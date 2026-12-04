@@ -154,3 +154,7 @@ figcaption{font-size:.85rem;color:#6b625c;margin-top:.5rem}
 @media (max-width:600px){.photo-pair{grid-template-columns:1fr}}
 
 .banner .cta-row{justify-content:center}
+
+.area-chips{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0;padding:0}
+.area-chips li{background:rgba(247,147,30,.16);border:1px solid rgba(247,147,30,.55);color:#fff;border-radius:999px;padding:.4rem .95rem;font-weight:600;font-size:.95rem}
+.prose-p{max-width:760px;line-height:1.7;margin:0 0 1rem}
